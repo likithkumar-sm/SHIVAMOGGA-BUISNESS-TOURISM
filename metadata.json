@@ -1,0 +1,6 @@
+{
+  "name": "Explore Shivamogga",
+  "description": "Smart Local Tourism Business Portal connecting travelers directly with Shivamogga homestays, local guides, authentic Malnad cuisine, transport, and Western Ghats destinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
